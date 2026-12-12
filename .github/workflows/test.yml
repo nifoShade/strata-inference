@@ -30,7 +30,6 @@ jobs:
 
       - name: Build release binary
         timeout-minutes: 10
-        working-directory: strata-inference
         run: |
           set -euo pipefail
           cargo build --release --target ${{ matrix.target }}
