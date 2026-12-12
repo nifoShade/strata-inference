@@ -235,6 +235,7 @@ impl GenerationEngine {
     }
 
     /// Build a CPU-backed generation engine.
+    #[allow(dead_code)]
     fn from_gguf_cpu(path: &Path) -> Result<Self, InferenceError> {
         Self::from_gguf_cpu_with_ctx(path, None)
     }
